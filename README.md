@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Mono no Aware" />
+  <img src="./banner1.png" alt="Mono no Aware" />
 </p>
 
 ### `0x00` // about
